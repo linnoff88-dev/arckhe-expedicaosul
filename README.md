@@ -2,7 +2,7 @@
 
 # Expedição Sul — animações de trajeto
 
-[![Expedição Sul](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-expedicaosul/guia/)
+[![Expedição Sul](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-expedicaosul/guia/index.html)
 
 Três viagens de carro pelos Andes, pelo pampa e pelo litoral do Uruguai, transformadas em **animações de mapa**:
 satélite real, o veículo andando na estrada verdadeira, painel com km, altitude, país e estrada, e embaixo um
@@ -150,4 +150,4 @@ Natural Earth · OSRM · SRTM 30 m via OpenTopoData · Wikipedia (ES/PT/EN).
 
 **Gerado por IA:** veículos e balsa vistos de cima (flux2-klein) · trilhas e efeitos sonoros (Magnific — Lyria 3 Pro / ElevenLabs).
 
-Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-expedicaosul).
+Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-expedicaosul/guia/index.html).
