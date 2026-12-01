@@ -1,5 +1,5 @@
 import json, base64, os, urllib.request
-OUT='/home/nmaldaner/projetos/expedicaosul/volta-defender/data/ferry_raw'; os.makedirs(OUT,exist_ok=True)
+OUT='/home/nmaldaner/projetos/arckhe-expedicaosul/volta-defender/data/ferry_raw'; os.makedirs(OUT,exist_ok=True)
 prompt=("Orthographic top-down aerial photograph looking straight down at a modern white high-speed passenger catamaran ferry, "
         "the bow points up toward the top of the image, whole vessel visible and centered, dark blue windows, orange and white livery accents, "
         "empty open car deck at the stern, photorealistic, sharp, on a flat uniform solid magenta (#FF00FF) chroma key background, no water, nothing else in frame")

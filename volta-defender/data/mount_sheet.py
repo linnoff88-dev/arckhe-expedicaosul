@@ -3,7 +3,7 @@ from PIL import Image
 import numpy as np
 
 # Dimensões das 3 imagens recortadas
-cuts = sorted(glob.glob('/home/nmaldaner/projetos/expedicaosul/volta-defender/data/ferry_cut/*.png'))
+cuts = sorted(glob.glob('/home/nmaldaner/projetos/arckhe-expedicaosul/volta-defender/data/ferry_cut/*.png'))
 images = [Image.open(f).convert('RGBA') for f in cuts]
 
 # Redimensionar cada uma para altura 400, manter proporcao
@@ -35,7 +35,7 @@ for i, img in enumerate(resized):
     x_pos += widths[i] + margin
 
 # Criar pasta qa se nêo existir
-qa_dir = '/home/nmaldaner/projetos/expedicaosul/volta-defender/data/qa'
+qa_dir = '/home/nmaldaner/projetos/arckhe-expedicaosul/volta-defender/data/qa'
 os.makedirs(qa_dir, exist_ok=True)
 
 # Salvar
