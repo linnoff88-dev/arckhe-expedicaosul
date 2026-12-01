@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Expediçêo Sul — animações de trajeto e o motor de rota</title>
 <meta name="description" content="Três viagens de carro pelos Andes, pampa e litoral do Uruguai viraram animações de mapa com satélite real, veículo na estrada verdadeira, HUD e diário de bordo. Veja os 8 vídeos e como o motor de rota (HTML + GSAP + HyperFrames) funciona por dentro.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-expedicaosul/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-expedicaosul/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-expedicaosul/
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-expedicaosul/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -49,7 +50,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   nav .lang{display:inline-flex;align-items:center;gap:6px;font-family:Sora;font-size:.78rem;letter-spacing:.06em}
@@ -84,7 +85,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -143,7 +144,7 @@
     <a class="sec" href="#custos">Custos</a>
     <span class="lang" id="langsel" aria-label="Idioma"><a href="index.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a><span class="dot">·</span><a href="en/index.html" hreflang="en" lang="en">EN</a><span class="dot">·</span><a href="es/index.html" hreflang="es" lang="es">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/expedicaosul" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-expedicaosul" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -157,10 +158,10 @@
       <div class="cta">
         <a class="btn" href="#videos">Ver os vídeos</a>
         <a class="btn ghost" href="#motor">Como o motor funciona</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/expedicaosul" target="_blank" rel="noopener">Código no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-expedicaosul" target="_blank" rel="noopener">Código no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner Expediçêo Sul: mapa do sul da América do Sul com a rota, a Defender na balsa e os recursos do motor (rota OSRM + balsa OSM, satélite em camadas, relógio único, diário de bordo, casado com a música, 9:16 e 16:9)"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner Expediçêo Sul: mapa do sul da América do Sul com a rota, a Defender na balsa e os recursos do motor (rota OSRM + balsa OSM, satélite em camadas, relógio único, diário de bordo, casado com a música, 9:16 e 16:9)"></figure>
   </div>
 </header>
 
@@ -316,7 +317,7 @@ cam    = <span class="k">camera</span>(t)        <span class="c">// centro + esc
   <div class="step"><div class="b">1</div><div>
     <h3>Clonar e abrir uma viagem</h3>
     <p>O preview do HyperFrames abre o quadro no navegador, com a timeline para arrastar.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/expedicaosul</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-expedicaosul</span>
 <span class="k">cd</span> arckhe-expedicaosul/ida-defender
 <span class="k">npm run</span> dev      <span class="c"># = npx hyperframes preview</span></pre>
   </div></div>
@@ -370,7 +371,7 @@ cam    = <span class="k">camera</span>(t)        <span class="c">// centro + esc
     <tr><td>A ida (9:16 + 16:9)</td><td>24,4 min</td><td>6,85</td><td>160</td></tr>
     <tr><td><b>Total</b></td><td><b>~2h03</b></td><td><b>36,22</b></td><td><b>530</b></td></tr>
   </table></div>
-  <div class="note">98–99,5% da entrada veio do cache. A volta pagou a construçêo do motor genérico; a ida só reaproveitou. Imagem (flux2-klein) e renders (HyperFrames) rodaram local, sem custo. Detalhes no <a href="https://github.com/linnoff88-dev/expedicaosul#estat%C3%ADsticas-de-produ%C3%A7%C3%A3o" target="_blank" rel="noopener">README</a>.</div>
+  <div class="note">98–99,5% da entrada veio do cache. A volta pagou a construçêo do motor genérico; a ida só reaproveitou. Imagem (flux2-klein) e renders (HyperFrames) rodaram local, sem custo. Detalhes no <a href="https://github.com/linnoff88-dev/arckhe-expedicaosul#estat%C3%ADsticas-de-produ%C3%A7%C3%A3o" target="_blank" rel="noopener">README</a>.</div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -387,7 +388,7 @@ cam    = <span class="k">camera</span>(t)        <span class="c">// centro + esc
   <div class="wrap">
     <div class="pill">HyperFrames</div><div class="pill">GSAP</div><div class="pill">OpenStreetMap · OSRM</div><div class="pill">Esri World Imagery</div><div class="pill">Claude Code</div>
     <p style="margin-top:18px">Expediçêo Sul · mapa: Esri, Maxar, Earthstar Geographics · © colaboradores do OpenStreetMap (ODbL) · fotos: Wikimedia Commons (créditos no README) ·
-      <a href="https://github.com/linnoff88-dev/expedicaosul">linnoff88-dev/expedicaosul</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-expedicaosul">linnoff88-dev/expedicaosul</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

@@ -2,7 +2,7 @@
 
 # Expediçêo Sul — animaciones de recorrido
 
-[![Expediçêo Sul](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Expediçêo Sul](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-expedicaosul/
 
 Tres viajes en auto por los Andes, por la pampa y por la costa de Uruguay, convertidos en **animaciones de mapa**:
 satélite real, el vehículo avanzando por la carretera real, panel con km, altitud, país y carretera, y abajo un
@@ -13,7 +13,7 @@ Hecho con [HyperFrames](https://hyperframes.heygen.com) (HTML → video) y Claud
 
 ## 📖 Guía de uso
 
-Guía completa (los 8 videos + cómo funciona el motor de ruta + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (los 8 videos + cómo funciona el motor de ruta + paso a paso): **https://linnoff88-dev.github.io/arckhe-expedicaosul/
 
 ---
 
