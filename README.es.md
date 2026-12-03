@@ -150,4 +150,4 @@ Natural Earth · OSRM · SRTM 30 m vía OpenTopoData · Wikipedia (ES/PT/EN).
 
 **Generado por IA:** vehículos y ferry vistos desde arriba (flux2-klein) · pistas musicales y efectos de sonido (Magnific — Lyria 3 Pro / ElevenLabs).
 
-Contenido abierto de [ARCKHÉ AI](https://ARCKHÉ AI).
+Contenido abierto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
